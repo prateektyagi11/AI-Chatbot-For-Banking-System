@@ -1,0 +1,86 @@
+BANKING SUPPORT KNOWLEDGE BASE
+
+PERSONAL LOANS
+
+Personal loans are unsecured loans.
+
+Eligibility:
+21+
+
+Amount:
+₹50,000–₹20,00,000
+
+Interest:
+10–16%
+
+Tenure:
+1–5 years
+
+Processing:
+2%
+
+Approval:
+24–72 hours
+
+
+------------------
+
+
+CREDIT CARD
+
+Eligibility:
+18+
+
+Limit:
+₹50,000–₹5 lakh
+
+Late fee:
+₹500
+
+Reward:
+1 point per ₹100
+
+
+------------------
+
+
+KYC
+
+Required:
+
+PAN
+
+Aadhaar
+
+Passport
+
+Driving License
+
+Opening:
+24 hours
+
+
+------------------
+
+
+EMI
+
+Formula:
+
+EMI =
+P × R × (1+R)^N
+
+
+------------------
+
+
+SAVINGS ACCOUNT
+
+Minimum:
+₹5000
+
+ATM:
+Unlimited
+
+Support:
+support@bank.com

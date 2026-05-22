@@ -1,0 +1,85 @@
+body{
+
+    margin:0;
+    
+    background:#0f172a;
+    
+    font-family:sans-serif;
+    
+    display:flex;
+    
+    justify-content:center;
+    
+    padding-top:50px;
+    
+    }
+    
+    .container{
+    
+    width:700px;
+    
+    background:white;
+    
+    padding:30px;
+    
+    border-radius:20px;
+    
+    }
+    
+    h1{
+    
+    text-align:center;
+    
+    }
+    
+    #chat{
+    
+    height:450px;
+    
+    overflow:auto;
+    
+    border:1px solid #ddd;
+    
+    padding:20px;
+    
+    margin-bottom:20px;
+    
+    }
+    
+    .user{
+    
+    margin:10px;
+    
+    text-align:right;
+    
+    }
+    
+    .bot{
+    
+    margin:10px;
+    
+    }
+    
+    .controls{
+    
+    display:flex;
+    
+    gap:10px;
+    
+    }
+    
+    input{
+    
+    flex:1;
+    
+    padding:15px;
+    
+    }
+    
+    button{
+    
+    padding:15px;
+    
+    cursor:pointer;
+    
+    }
